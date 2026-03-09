@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amal Furnishers | Welcome to the Place Where We Create Your Dream</title>
+    <meta name="description" content="At Amal Furnishers, we create modern, stylish, and high-quality furniture for homes, apartments, hotels, and offices.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: { brand: { DEFAULT: '#8B5A2B', dark: '#4A3728', light: '#F5E6D3', black: '#1A1A1A' } },
+            fontFamily: { sans: ['Inter', 'sans-serif'], serif: ['Playfair Display', 'serif'] }
+          }
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#FAFAFA] text-brand-black">
+
+<!-- Navigation -->
+<nav class="fixed w-full z-50 glass border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+            <div class="flex-shrink-0 flex items-center">
+                <a href="index.html" class="text-2xl font-serif font-bold text-brand-dark tracking-wide">Amal Furnishers</a>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-brand-dark font-medium border-b-2 border-brand transition duration-300 py-1">Home</a>
+                <a href="about.html" class="text-gray-600 hover:text-brand-dark transition duration-300 py-1">About Us</a>
+                <a href="products.html" class="text-gray-600 hover:text-brand-dark transition duration-300 py-1">Products</a>
+                <a href="projects.html" class="text-gray-600 hover:text-brand-dark transition duration-300 py-1">Projects & Quality</a>
+                <a href="contact.html" class="text-gray-600 hover:text-brand-dark transition duration-300 py-1">Contact</a>
+            </div>
+            <!-- mobile button -->
+            <div class="md:hidden flex items-center">
+                <button id="mobile-menu-btn" class="text-brand-dark focus:outline-none">
+                    <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                </button>
+            </div>
+        </div>
+    </div>
+    <!-- mobile menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b absolute w-full shadow-lg">
+        <ul class="px-2 pt-2 pb-4 space-y-1">
+            <li><a href="index.html" class="block px-3 py-2 text-brand-dark font-medium bg-brand-light/20 rounded">Home</a></li>
+            <li><a href="about.html" class="block px-3 py-2 text-gray-600 hover:text-brand-dark rounded">About Us</a></li>
+            <li><a href="products.html" class="block px-3 py-2 text-gray-600 hover:text-brand-dark rounded">Products</a></li>
+            <li><a href="projects.html" class="block px-3 py-2 text-gray-600 hover:text-brand-dark rounded">Projects & Quality</a></li>
+            <li><a href="contact.html" class="block px-3 py-2 text-gray-600 hover:text-brand-dark rounded">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="relative h-screen flex items-center justify-center overflow-hidden">
+    <!-- Background Image -->
+    <div class="absolute inset-0 w-full h-full">
+        <div class="absolute inset-0 bg-black/40 z-10"></div>
+        <img src="images/hero.png" alt="Modern Furniture Setting" class="w-full h-full object-cover">
+    </div>
+    <!-- Content -->
+    <div class="relative z-20 text-center px-4 max-w-4xl mx-auto mt-20 fade-in-up">
+        <p class="text-brand-light text-sm md:text-md uppercase tracking-widest mb-4 font-medium">Welcome to the place where we create your dream</p>
+        <h1 class="text-5xl md:text-7xl font-serif text-white mb-6 leading-tight drop-shadow-lg">Luxury Furniture<br>For Every Space</h1>
+        <p class="text-lg md:text-xl text-gray-200 mb-10 max-w-2xl mx-auto font-light leading-relaxed">At Amal Furnishers (Pvt) Ltd, we bring comfort, beauty, and durability into every home, apartment, hotel, and office.</p>
+        <div class="flex flex-col sm:flex-row justify-center gap-4">
+            <a href="products.html" class="btn-primary px-8 py-3 rounded-sm font-medium text-lg uppercase tracking-wider text-center">View Collection</a>
+            <a href="contact.html" class="bg-white/10 hover:bg-white/20 text-white border border-white/30 px-8 py-3 rounded-sm font-medium text-lg uppercase tracking-wider transition duration-300 text-center backdrop-blur-sm">Contact Us</a>
+        </div>
+    </div>
+</section>
+
+<!-- Introduction Section -->
+<section class="py-24 bg-white relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div class="animate-on-scroll">
+                <p class="text-brand font-semibold tracking-wide uppercase text-sm mb-2">Nearly 50 Years of Experience</p>
+                <h2 class="text-4xl md:text-5xl font-serif text-brand-dark mb-6 leading-tight">Masterfully Crafted Elegance</h2>
+                <p class="text-gray-600 mb-6 text-lg leading-relaxed">With a hand-crafted talented workforce, we create modern, stylish, and high-quality furniture. Our goal is to bring comfort, beauty, and durability into every space.</p>
+                <p class="text-gray-600 mb-8 text-lg leading-relaxed">With a very strong foundation and a reliable customer base, we've achieved nearly 50 years of experience offering the best service.</p>
+                <a href="about.html" class="text-brand font-medium pb-1 border-b animate-pulse hover:text-brand-dark transition">Discover Our Story →</a>
+            </div>
+            <div class="grid grid-cols-2 gap-4 animate-on-scroll delay-200">
+                <div class="space-y-4 pt-10">
+                    <div class="img-zoom-hover rounded-sm overflow-hidden shadow-lg h-64">
+                        <img src="images/bedroom.png" alt="Bedroom Furniture" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="space-y-4">
+                    <div class="img-zoom-hover rounded-sm overflow-hidden shadow-lg h-64">
+                        <img src="images/dining.png" alt="Dining Room" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="py-20 bg-brand-dark text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16 animate-on-scroll">
+            <h2 class="text-4xl font-serif mb-4">Why choose Amal Furnishers?</h2>
+            <div class="w-24 h-1 bg-brand mx-auto"></div>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-8 text-center animate-on-scroll delay-100">
+            <div class="p-6 border border-white/10 rounded-sm bg-white/5 hover:bg-white/10 transition duration-300">
+                <div class="w-12 h-12 rounded-full border border-brand text-brand flex items-center justify-center text-xl mx-auto mb-4 bg-brand-light">💎</div>
+                <h3 class="text-lg font-medium mb-2 font-serif">High Quality Wood</h3>
+            </div>
+            <div class="p-6 border border-white/10 rounded-sm bg-white/5 hover:bg-white/10 transition duration-300">
+                <div class="w-12 h-12 rounded-full border border-brand text-brand flex items-center justify-center text-xl mx-auto mb-4 bg-brand-light">✨</div>
+                <h3 class="text-lg font-medium mb-2 font-serif">Elegant Designs</h3>
+            </div>
+            <div class="p-6 border border-white/10 rounded-sm bg-white/5 hover:bg-white/10 transition duration-300">
+                <div class="w-12 h-12 rounded-full border border-brand text-brand flex items-center justify-center text-xl mx-auto mb-4 bg-brand-light">✍️</div>
+                <h3 class="text-lg font-medium mb-2 font-serif">Custom-Made</h3>
+            </div>
+            <div class="p-6 border border-white/10 rounded-sm bg-white/5 hover:bg-white/10 transition duration-300">
+                <div class="w-12 h-12 rounded-full border border-brand text-brand flex items-center justify-center text-xl mx-auto mb-4 bg-brand-light">🔨</div>
+                <h3 class="text-lg font-medium mb-2 font-serif">Craftsmanship</h3>
+            </div>
+            <div class="p-6 border border-white/10 rounded-sm bg-white/5 hover:bg-white/10 transition duration-300">
+                <div class="w-12 h-12 rounded-full border border-brand text-brand flex items-center justify-center text-xl mx-auto mb-4 bg-brand-light">❤️</div>
+                <h3 class="text-lg font-medium mb-2 font-serif">Trusted Quality</h3>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Categories & Best Sellers -->
+<section class="py-24 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="flex justify-between items-end mb-12 animate-on-scroll">
+            <div>
+                <span class="text-brand uppercase text-sm font-bold tracking-widest">Collections</span>
+                <h2 class="text-4xl font-serif text-brand-dark mt-2">Explore Categories</h2>
+            </div>
+            <a href="products.html" class="hidden sm:inline-block text-brand-dark border-b border-brand pb-1 hover:text-brand transition">View All Categories</a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-24 animate-on-scroll delay-100">
+            <!-- Living Room -->
+            <div class="group relative overflow-hidden rounded-sm shadow-md aspect-[4/5] img-zoom-hover block cursor-pointer">
+                <img src="images/hero.png" alt="Living Room" class="absolute inset-0 w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                <div class="absolute bottom-0 left-0 p-6 z-20">
+                    <h3 class="text-2xl font-serif text-white mb-1">Living Room</h3>
+                    <p class="text-gray-300 text-sm group-hover:text-white transition">Explore Collection →</p>
+                </div>
+            </div>
+            <!-- Bedroom -->
+            <div class="group relative overflow-hidden rounded-sm shadow-md aspect-[4/5] img-zoom-hover block cursor-pointer">
+                <img src="images/bedroom.png" alt="Bedroom" class="absolute inset-0 w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                <div class="absolute bottom-0 left-0 p-6 z-20">
+                    <h3 class="text-2xl font-serif text-white mb-1">Bedroom</h3>
+                    <p class="text-gray-300 text-sm group-hover:text-white transition">Explore Collection →</p>
+                </div>
+            </div>
+            <!-- Dining Room -->
+            <div class="group relative overflow-hidden rounded-sm shadow-md aspect-[4/5] img-zoom-hover block cursor-pointer">
+                <img src="images/dining.png" alt="Dining Room" class="absolute inset-0 w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                <div class="absolute bottom-0 left-0 p-6 z-20">
+                    <h3 class="text-2xl font-serif text-white mb-1">Dining Room</h3>
+                    <p class="text-gray-300 text-sm group-hover:text-white transition">Explore Collection →</p>
+                </div>
+            </div>
+            <!-- Office Furniture -->
+            <div class="group relative overflow-hidden rounded-sm shadow-md aspect-[4/5] img-zoom-hover block cursor-pointer">
+                <img src="images/office.png" alt="Office" class="absolute inset-0 w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                <div class="absolute bottom-0 left-0 p-6 z-20">
+                    <h3 class="text-2xl font-serif text-white mb-1">Office Furniture</h3>
+                    <p class="text-gray-300 text-sm group-hover:text-white transition">Explore Collection →</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white p-10 md:p-16 rounded-sm shadow-xl flex flex-col md:flex-row gap-12 items-center animate-on-scroll delay-200">
+            <div class="w-full md:w-1/2">
+                <h2 class="text-3xl md:text-4xl font-serif text-brand-dark mb-6">Our Best Sellers</h2>
+                <p class="text-gray-600 mb-6 text-lg">Our most popular furniture pieces crafted precisely for comfort and style.</p>
+                <ul class="space-y-3 mb-8">
+                    <li class="flex items-center text-gray-700 font-medium"><span class="w-2 h-2 bg-brand rounded-full mr-3"></span>Modern sofa sets</li>
+                    <li class="flex items-center text-gray-700 font-medium"><span class="w-2 h-2 bg-brand rounded-full mr-3"></span>Luxury beds</li>
+                    <li class="flex items-center text-gray-700 font-medium"><span class="w-2 h-2 bg-brand rounded-full mr-3"></span>Dining tables</li>
+                    <li class="flex items-center text-gray-700 font-medium"><span class="w-2 h-2 bg-brand rounded-full mr-3"></span>Stylish chairs</li>
+                    <li class="flex items-center text-gray-700 font-medium"><span class="w-2 h-2 bg-brand rounded-full mr-3"></span>TV cabinets</li>
+                </ul>
+                <a href="products.html" class="btn-primary inline-block px-8 py-3 rounded-sm font-medium">Shop Best Sellers</a>
+            </div>
+            <div class="w-full md:w-1/2 relative">
+                <div class="absolute inset-0 bg-brand-light transform translate-x-4 translate-y-4 rounded-sm"></div>
+                <img src="images/hero.png" class="relative z-10 w-full object-cover h-[400px] rounded-sm shadow-lg" alt="Best Seller Sofa">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Custom Idea section -->
+<section class="py-20 bg-brand/10 border-t border-brand/20">
+    <div class="max-w-4xl mx-auto px-4 text-center animate-on-scroll">
+        <h2 class="text-3xl md:text-5xl font-serif text-brand-dark mb-6">Bring Ideas to Reality</h2>
+        <p class="text-xl text-gray-700 italic font-serif mb-8">"Our special talent: we can customize your ideas and bring them to reality."</p>
+        <a href="contact.html" class="btn-primary inline-block px-10 py-4 uppercase tracking-widest text-sm rounded-sm">Request Custom Furniture</a>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-[#111111] text-white pt-16 pb-8 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+            <div>
+                <a href="index.html" class="text-2xl font-serif font-bold text-white tracking-wide mb-6 inline-block">Amal<br><span class="text-brand">Furnishers</span></a>
+                <p class="text-gray-400 text-sm leading-relaxed mb-6">Offering the best in quality, comfort, and stylish modern design. With nearly 50 years of experience.</p>
+            </div>
+            <div>
+                <h4 class="text-lg font-serif mb-6 text-white border-b border-gray-800 pb-2">Quick Links</h4>
+                <ul class="space-y-3">
+                    <li><a href="index.html" class="text-gray-400 hover:text-brand transition text-sm">Home</a></li>
+                    <li><a href="about.html" class="text-gray-400 hover:text-brand transition text-sm">Company Details</a></li>
+                    <li><a href="products.html" class="text-gray-400 hover:text-brand transition text-sm">Products</a></li>
+                    <li><a href="projects.html" class="text-gray-400 hover:text-brand transition text-sm">Projects & Wood</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-lg font-serif mb-6 text-white border-b border-gray-800 pb-2">Collections</h4>
+                <ul class="space-y-3">
+                    <li><a href="products.html" class="text-gray-400 hover:text-brand transition text-sm">Living Room</a></li>
+                    <li><a href="products.html" class="text-gray-400 hover:text-brand transition text-sm">Bedroom</a></li>
+                    <li><a href="products.html" class="text-gray-400 hover:text-brand transition text-sm">Dining</a></li>
+                    <li><a href="products.html" class="text-gray-400 hover:text-brand transition text-sm">Office & Custom</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-lg font-serif mb-6 text-white border-b border-gray-800 pb-2">Contact Us</h4>
+                <ul class="space-y-3 text-gray-400 text-sm">
+                    <li class="flex items-start"><span class="mr-2">📞</span><span>Phone: [Number]</span></li>
+                    <li class="flex items-start"><span class="mr-2">💬</span><span>WhatsApp: [Number]</span></li>
+                    <li class="flex items-start"><span class="mr-2">📧</span><span>Email: inquiry@amalfurnishers.com</span></li>
+                    <li class="flex items-start"><span class="mr-2">📍</span><span>Address: [Showroom Address]</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+            <p class="text-gray-500 text-sm mb-4 md:mb-0">&copy; 2026 Amal Furnishers (Pvt) Ltd. All rights reserved.</p>
+            <div class="flex space-x-4">
+               <span class="text-gray-500 text-xs">Premium Woodsmanship</span>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
